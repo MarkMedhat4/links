@@ -1,0 +1,25 @@
+{
+  "name": "markmedhat — Mark Medhat",
+  "short_name": "markmedhat",
+  "description": "Mark Medhat — AASTMT Engineering (ECE). All my links in one place.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4cfdd",
+  "theme_color": "#cda989",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
